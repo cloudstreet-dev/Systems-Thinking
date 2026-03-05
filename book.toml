@@ -1,0 +1,20 @@
+[book]
+title = "Systems Thinking"
+authors = ["CloudStreet"]
+description = "A deep treatise on systems thinking — from prehistoric cognition to digital twins and AI-assisted simulation."
+language = "en"
+multilingual = false
+src = "src"
+
+[output.html]
+theme = "navy"
+default-theme = "navy"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/cloudstreet-dev/Systems-Thinking"
+git-repository-icon = "fa-github"
+edit-url-template = "https://github.com/cloudstreet-dev/Systems-Thinking/edit/main/{path}"
+site-url = "/Systems-Thinking/"
+
+[output.html.fold]
+enable = true
+level = 1
